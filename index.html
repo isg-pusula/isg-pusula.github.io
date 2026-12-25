@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <base href="/">
+  <meta charset="UTF-8">
+  <title>İSG Pusula</title>
+  <meta name="description" content="Firma, evrak ve ziyaret takibi">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Kişisel bir çalışma sayfası: arama motorlarında çıkmasın. -->
+  <meta name="robots" content="noindex, nofollow">
+  <!-- Harita sunucusu sayfa adresini görmek ister; sorgu kısmı gönderilmez. -->
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <!-- Yalnız bu sitenin kodu çalışabilir; sayfa yalnız burada yazılı
+       adreslere bağlanır (Microsoft girişi, OneDrive, izin listesi, harita, yazı tipi). 'unsafe-eval' PDF önizleme
+       bileşeninin pdf.js'i yükleme biçimi için gereklidir. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; media-src 'self' blob:; img-src 'self' data: blob: https://tile.openstreetmap.org; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' data: blob: https://sqxklfquqjtqqsrqwxdn.supabase.co https://login.microsoftonline.com https://graph.microsoft.com https://*.onedrive.com https://*.1drv.com https://*.microsoftpersonalcontent.com https://*.livefilestore.com https://*.live.com https://*.sharepoint.com https://tile.openstreetmap.org https://nominatim.openstreetmap.org https://fonts.gstatic.com; frame-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#1c211d" media="(prefers-color-scheme: dark)">
+  <style>
+    body { margin: 0; background: #f7f8f7; }
+    #yukleniyor { position: fixed; inset: 0; display: flex; flex-direction: column;
+      align-items: center; justify-content: center; gap: 16px;
+      font: 16px system-ui, sans-serif; color: #1f2a1f; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #121613; }
+      #yukleniyor { color: #e6ebe6; }
+    }
+  </style>
+  <script src="acilis.js?v=2.10.1-30"></script>
+  <script src="flutter_bootstrap.js?v=2.10.1-30" async></script>
+</head>
+<body>
+  <div id="yukleniyor">
+    <img src="icons/Icon-192.png" width="72" height="72" alt="">
+    <span>İSG Pusula açılıyor…</span>
+  </div>
+</body>
+</html>
